@@ -234,7 +234,13 @@
         "freshness": 0.9481573998193523
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เผยแพร่พันธมิตรเทคโนโลยียานอวกาศขนาดเล็กและนวัตกรรมระยะเริ่มต้นด้านเทคโนโลยีอวกาศ",
+      "translation": {
+        "sourceTitle": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:16.624Z"
+      }
     },
     {
       "id": "feed-6f4687eb996688edbc24",
@@ -262,7 +268,13 @@
         "freshness": 0.8905465157011883
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ภารกิจที่ได้รับการสนับสนุนโดย NASA เพื่อทดสอบเทคโนโลยีเชื้อเพลิงความเย็น",
+      "translation": {
+        "sourceTitle": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:16.624Z"
+      }
     },
     {
       "id": "feed-52ebae2a3a561380b96a",
@@ -290,7 +302,13 @@
         "freshness": 0.8722913903174301
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "NASA นำการสื่อสารควอนตัมสู่ท้องฟ้า",
+      "translation": {
+        "sourceTitle": "NASA Takes Quantum Communications to Skies",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:16.624Z"
+      }
     },
     {
       "id": "feed-280f9e69dd10cc38d7b9",
@@ -318,7 +336,13 @@
         "freshness": 0.8332282040373151
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "งานเฉลิมฉลองสถานีอวกาศ",
+      "translation": {
+        "sourceTitle": "Space Station Festivities",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:16.624Z"
+      }
     },
     {
       "id": "feed-f0fc7e3dd2a16d8298b3",
@@ -346,7 +370,13 @@
         "freshness": 0.8292595991981597
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ภารกิจ Dragonfly ของ NASA เตรียมสำรวจ Titan ทีละธาตุ",
+      "translation": {
+        "sourceTitle": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:16.624Z"
+      }
     },
     {
       "id": "feed-605d7ccd3ae8cc67e293",
@@ -374,7 +404,13 @@
         "freshness": 0.8131590891676579
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "EIC: สำนักงานเทคโนโลยีวิทยาศาสตร์โลก",
+      "translation": {
+        "sourceTitle": "EIC: Earth Science Technology Office",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:16.624Z"
+      }
     },
     {
       "id": "feed-657c5aabdd0e1f0646a4",
@@ -402,7 +438,13 @@
         "freshness": 0.8082049367287581
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "NASA ประกาศรางวัลใหม่สำหรับแนวคิดนวัตกรรมอากาศยาน 11 รายการ",
+      "translation": {
+        "sourceTitle": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:16.624Z"
+      }
     },
     {
       "id": "feed-7130fc2768d7a5fb6ee6",
@@ -430,7 +472,13 @@
         "freshness": 0.8041460755667535
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ส่งตัวอย่างบรรยากาศและเมฆของดาวศุกร์เพื่อการศึกษาชีววิทยานอกโลก",
+      "translation": {
+        "sourceTitle": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-4412bb3a4c6d6a16555c",
@@ -458,7 +506,13 @@
         "freshness": 0.8037785233644876
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ริบบอน: โครงสร้างใบเรือแบบไร้กรอบสำหรับสังเกตขั้วสุริยะ",
+      "translation": {
+        "sourceTitle": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-eea2c8231eba3bf3da9f",
@@ -486,7 +540,13 @@
         "freshness": 0.8028487623075895
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ยานสำรวจอัจฉริยะทั้งในอากาศและพื้นผิวดาวอังคาร (MAGGIE)",
+      "translation": {
+        "sourceTitle": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-aec9b3356666164c21e0",
@@ -514,7 +574,13 @@
         "freshness": 0.9589343399854768
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ลุยจิ มันโญเน ถูกตัดสินจำคุกเกิน 35 ปี ฆ่า CEO ด้านสุขภาพ",
+      "translation": {
+        "sourceTitle": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-da1a2bfb0891841bf69b",
@@ -542,7 +608,13 @@
         "freshness": 0.9648626887998357
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ทหารสหรัฐฯ ถูกตัดสินว่ามีความผิดฉ้อโกงทางโทรคมนาคมในการเดิมพัน 400,000 ดอลลาร์เพื่อโค่นมาดูโร",
+      "translation": {
+        "sourceTitle": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-3040a44c85de53a00293",
@@ -570,7 +642,13 @@
         "freshness": 0.9167228988031426
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ยูเครนโจมตีสะพานรัสเซียไปคาบสมุทรไครเมีย รัสเซียแถลง",
+      "translation": {
+        "sourceTitle": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-2c631a0759f50e9a1a8f",
@@ -598,7 +676,13 @@
         "freshness": 0.8823030299168644
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เชฟชาวจีนเหลียง เจีย ไฉ ผู้ถูกฆ่าในการโจมตีรถไฟใต้ดิน ถูกรำลึกในพิธีที่นิวยอร์ก",
+      "translation": {
+        "sourceTitle": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-ce4f5c93d251e836ddd1",
@@ -626,7 +710,13 @@
         "freshness": 0.9719857305898323
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "‘วิญญาณฉันเหมือนหลุดออกจากร่าง’ - ริแอนน่ารายงานประสบการณ์คลานกับพื้นเมื่อเสียงปืนยิงใกล้บ้านในลอสแอนเจลิส",
+      "translation": {
+        "sourceTitle": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-79ec5dcd8c9bf25fb6b4",
@@ -654,7 +744,13 @@
         "freshness": 0.9082160833920881
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "นักดับเพลิงและเจ้าหน้าที่ป่าไม้ชิลีถูกตัดสินจำคุกยาวฐานก่อไฟป่าทำให้มีผู้เสียชีวิต",
+      "translation": {
+        "sourceTitle": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-112950f810608be66474",
@@ -682,7 +778,13 @@
         "freshness": 0.8830845816730197
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ทหารรักษาสันติภาพยูเอ็นจะถอนตัวจากเลบานอนในปีหน้า",
+      "translation": {
+        "sourceTitle": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-234294418701ea6b53f2",
@@ -710,7 +812,13 @@
         "freshness": 0.7610814858373092
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "จัสติน ทิมเบอร์เลค เผยโดนทำร้ายในวัยเด็กในสารคดี",
+      "translation": {
+        "sourceTitle": "Justin Timberlake tells documentary he was abused as a toddler",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-98b3216cadce4f2657ee",
@@ -738,7 +846,13 @@
         "freshness": 0.8108940628027639
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "รัฐในเยอรมนีสนับสนุนตั้งคณะกรรมการพิจารณาห้ามพรรค AfD ภาคขวาจัด",
+      "translation": {
+        "sourceTitle": "German states back commission to assess possible ban on far-right AfD",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-4faab88f81e4b72e1411",
@@ -766,7 +880,13 @@
         "freshness": 0.8684432447884983
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ชายผิวดำที่ถูกตำรวจหยุดตรวจเกือบสิบครั้งชนะคดีสำคัญในศาลแคนาดา",
+      "translation": {
+        "sourceTitle": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-3367a3b49017c3f605a8",
@@ -794,7 +914,13 @@
         "freshness": 0.8201155873901353
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "อย่างน้อย 15 ผู้อพยพเสียชีวิตเมื่อเรือยางชนโขดหินใกล้เกาะในอิตาลี",
+      "translation": {
+        "sourceTitle": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-754860a9ef5076b4d5e7",
@@ -822,7 +948,13 @@
         "freshness": 0.7919538824795724
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ชายชาวสหรัฐฯ ที่เคยถูกนัดประหารถึง 9 ครั้ง ได้รับคำสั่งให้ปล่อยตัวจากศาล",
+      "translation": {
+        "sourceTitle": "US man who faced nine execution dates told by judge he can walk free from court",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-46caf4f167d91de22bfc",
@@ -850,7 +982,13 @@
         "freshness": 0.9661086568273628
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "คำให้การอันเต็มไปด้วยอารมณ์และคำขอโทษ: เบื้องหลังการตัดสินคดีลุยจิ มันโญเน",
+      "translation": {
+        "sourceTitle": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-63b195ec733b9c8ce813",
@@ -878,7 +1016,13 @@
         "freshness": 0.7858499669044974
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "แฟนๆ สหรัฐฯ สนุกกับ 'Dunesday' เมื่อภาพยนตร์บล็อกบัสเตอร์หลายเรื่องฉายพร้อมกัน",
+      "translation": {
+        "sourceTitle": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-4c217354bc319de9513b",
@@ -906,7 +1050,13 @@
         "freshness": 0.5669017630428603
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ชม: ทำไมประชากรสหรัฐฯ เติบโตช้าที่สุดเป็นประวัติการณ์?",
+      "translation": {
+        "sourceTitle": "Watch: Why is the US population growing at its lowest rate in history?",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-c2124e05d806c046bde8",
@@ -934,7 +1084,13 @@
         "freshness": 0.9414759117305288
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เพื่อนนักเคลื่อนไหวของเราถูกจำคุกเพิ่มอีก 10 ปี ตอนนี้เขากลัวว่าเราจะลืมเขา",
+      "translation": {
+        "sourceTitle": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-50b3a0211ab55a1d5753",
@@ -962,7 +1118,13 @@
         "freshness": 0.9703502570978205
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "‘ฉันรู้สึกเหมือนขอทาน’ - ภาระทางการเงินของผู้ป่วยมะเร็งในเคนยา",
+      "translation": {
+        "sourceTitle": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:23.565Z"
+      }
     },
     {
       "id": "feed-57d123a7e115ce434bfe",
@@ -990,7 +1152,13 @@
         "freshness": 0.9612734808787281
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "จดหมายขอบคุณจากเด็กชายตัวน้อย นำภาพยนตร์อินเดียเรื่องนี้สู่รางวัลออสการ์",
+      "translation": {
+        "sourceTitle": "A little boy's thank you letter takes this Indian film to Oscars",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-ace164b97ed47beb2438",
@@ -1018,7 +1186,13 @@
         "freshness": 0.8503951106949651
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "007 จะกลับมา - เผยเกมภาคต่อของเจมส์ บอนด์กำลังอยู่ในระหว่างพัฒนา",
+      "translation": {
+        "sourceTitle": "007 will return - James Bond game sequel revealed to be in the works",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-08639beefc81235c2a8d",
@@ -1046,7 +1220,13 @@
         "freshness": 0.8021939272188553
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "Meta แพ้การฟ้องร้องทางกฎหมายต่อค่าปรับจากกฎหมายความปลอดภัยออนไลน์ของ Ofcom",
+      "translation": {
+        "sourceTitle": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-7a8779ea8c0c15ab8806",
@@ -1074,7 +1254,13 @@
         "freshness": 0.675554107095186
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "Anthropic เปิดเผยการค้นพบ AI ทางชีวภาพที่เป็นไปได้หลายร้อยรายการ",
+      "translation": {
+        "sourceTitle": "Anthropic unveils hundreds of potential biological AI discoveries",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-868651828eac864b4f75",
@@ -1102,7 +1288,13 @@
         "freshness": 0.6102910846480095
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "การขโมยคริปโตทะลุเกิน 9 พันล้านดอลลาร์ แตะระดับสูงสุดใหม่ นักวิจัยเผย",
+      "translation": {
+        "sourceTitle": "Crypto thefts soar past $9bn to new high, researchers say",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-bae3f6c690142d015c36",
@@ -1164,7 +1356,13 @@
         "freshness": 0.7535391232162316
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "กลุ่มบริษัทก่อสร้างเรียกเก็บเงินเกินจริงสำหรับโรงเรียนและโรงพยาบาล ผู้ควบคุมเผย",
+      "translation": {
+        "sourceTitle": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-f25a8e18e1c96522ef71",
@@ -1192,7 +1390,13 @@
         "freshness": 0.7248560390673262
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ความต้องการใหญ่สำหรับ Grand Theft Auto VI ดันยอดขายร้านค้าเพิ่มขึ้น",
+      "translation": {
+        "sourceTitle": "Huge demand for Grand Theft Auto VI drives up shop sales",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-b461306a3ddf3fd1f0a7",
@@ -1220,7 +1424,13 @@
         "freshness": 0.691246311254858
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ญี่ปุ่นปรับขึ้นอัตราดอกเบี้ยอีกครั้ง ปิดปีด้วยการปรับเกินครั้งมากที่สุดตั้งแต่ปี 1989",
+      "translation": {
+        "sourceTitle": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-2085cbf17af42fab3499",
@@ -1248,7 +1458,13 @@
         "freshness": 0.5913740708483687
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "อเวนเจอร์สจะช่วยเพิ่มโอกาสงานในอุตสาหกรรมภาพยนตร์ของสหราชอาณาจักรได้หรือไม่?",
+      "translation": {
+        "sourceTitle": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-146deaf09a70d9527db9",
@@ -1276,7 +1492,13 @@
         "freshness": 0.6855455649716585
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เอลิซาเบธ โฮล์มส์ ขอเลิกคำตัดสินข้อหาฉ้อโกงโดยอ้างว่าสิ่งพิสูจน์ถูกปกปิด",
+      "translation": {
+        "sourceTitle": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-aa4d445923e98662beea",
@@ -1304,7 +1526,13 @@
         "freshness": 0.9413832942349397
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "สมาคมค้าปลีกกล่าวว่าการช็อปปิงช่วงคริสต์มาสปลายเป็นสิ่งจำเป็น",
+      "translation": {
+        "sourceTitle": "Late Christmas shopping surge 'essential' says retail association",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-3fc0749a122bb7372506",
@@ -1332,7 +1560,13 @@
         "freshness": 0.9107476835279802
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ค่าแก๊สจะเพิ่มขึ้นปีละ £237 ตั้งแต่เดือนมกราคม",
+      "translation": {
+        "sourceTitle": "Gas bills to rise by £237 a year from January",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-877147b6948f2a20fdb1",
@@ -1360,7 +1594,13 @@
         "freshness": 0.8116969072276263
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ค่าโดยสาร Bee Network คงที่ตลอดปี 2027",
+      "translation": {
+        "sourceTitle": "Bee Network fares frozen for whole of 2027",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-f237bb5b0ea7f06bd9d4",
@@ -1388,7 +1628,13 @@
         "freshness": 0.7720742369260847
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "กิจกรรมฟรีสำหรับครอบครัวในช่วงคริสต์มาส",
+      "translation": {
+        "sourceTitle": "Free activities for families over Christmas",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-824aa1a7dd180d46f67a",
@@ -1416,7 +1662,13 @@
         "freshness": 0.768472502269575
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "หญิงสาวต่อสู้เพื่อระดมเงินช่วยให้ผู้สูงอายุอบอุ่น",
+      "translation": {
+        "sourceTitle": "Woman struggles to raise cash to keep elderly warm",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-d457d4f47937b0f77f31",
@@ -1444,7 +1696,13 @@
         "freshness": 0.9347874087813365
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ข้อมูลผู้ป่วย 2.45 ล้านรายถูกเปิดเผยจากเหตุข้อมูลรั่วของ Quest Diagnostics",
+      "translation": {
+        "sourceTitle": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-a9d9c2845c9fdb0b41b5",
@@ -1472,7 +1730,13 @@
         "freshness": 0.9060479968514106
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "FreshBooks ปิดแพลตฟอร์มบัญชีหลังพบภัยคุกคามความปลอดภัย",
+      "translation": {
+        "sourceTitle": "FreshBooks takes accounting platform offline after security threat",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-a0648b0097d0a2f4db70",
@@ -1500,7 +1764,13 @@
         "freshness": 0.8875624236392684
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ยักษ์ใหญ่พลังงานโปแลนด์ถูกโจมตีไซเบอร์จนการขายน้ำมันที่สถานีบริการสะดุด",
+      "translation": {
+        "sourceTitle": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-534a0c47b29588de0557",
@@ -1528,7 +1798,13 @@
         "freshness": 0.8822468665810574
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ช่องโหว่ไซด์แชนเนลอาจทำให้ข้อมูลคลัง 1Password รั่วไหลสู่เว็บไซต์ใดก็ได้",
+      "translation": {
+        "sourceTitle": "Side-channel attack could leak 1Password vault data to any site",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-7ee42d518a191b45d042",
@@ -1556,7 +1832,13 @@
         "freshness": 0.7964396114400325
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "แชทบอทคือแนวหน้าและความเสี่ยงที่ใหญ่ที่สุดของคุณ",
+      "translation": {
+        "sourceTitle": "Chatbots Are Your Frontline and Your Biggest Risk",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:29.217Z"
+      }
     },
     {
       "id": "feed-f9a8b23a89fb60bde628",
@@ -1584,7 +1866,13 @@
         "freshness": 0.7390541673846676
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ช่องโหว่ใหม่ของ Barracuda ESG ถูกโจมตีในวันศูนย์กลาง",
+      "translation": {
+        "sourceTitle": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-9081b49b64df400b36bd",
@@ -1612,7 +1900,13 @@
         "freshness": 0.7227784169689244
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ข้อมูลรั่วไหลของ Deloitte เปิดเผยข้อมูลพนักงานเกือบ 390,000 คน",
+      "translation": {
+        "sourceTitle": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-397dab330672dc330fbf",
@@ -1640,7 +1934,13 @@
         "freshness": 0.7068610977254631
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "SonicWall เตือนช่องโหว่ร้ายแรงใน SMA1000 ถูกโจมตี",
+      "translation": {
+        "sourceTitle": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-e164c92de51000c36500",
@@ -1668,7 +1968,13 @@
         "freshness": 0.6916424512541163
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "1Password เชื่อมโยงการรั่วไหลข้อมูลเดือนพฤศจิกายนกับสัมภาษณ์งานปลอม",
+      "translation": {
+        "sourceTitle": "1Password links November security breach to fake job interview",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-f0ace911b2db7d37baf7",
@@ -1696,7 +2002,13 @@
         "freshness": 0.9258128814957397
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "Anthropic พุ่ง 12% ปิดเหนือมูลค่าตลาด 2 ล้านล้านดอลลาร์เป็นครั้งแรก",
+      "translation": {
+        "sourceTitle": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-3e2850d4234c57a3b587",
@@ -1724,7 +2036,13 @@
         "freshness": 0.8006587880795552
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ความคล้ายคลึงน่าสยองกับปี 1929 ขณะที่ตลาดมุ่งสู่วันหมดอายุออปชันทำลายสถิติ",
+      "translation": {
+        "sourceTitle": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-14a28ccb8bc83f5d70ce",
@@ -1752,7 +2070,13 @@
         "freshness": 0.9524579747219355
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ทหารสหรัฐฯ ถูกตัดสินว่ามีความผิดฉ้อโกงทางโทรศัพท์ในคดีเดิมพัน Polymarket โจมตี Maduro",
+      "translation": {
+        "sourceTitle": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-3aaa7630a023d004d056",
@@ -1780,7 +2104,13 @@
         "freshness": 0.9353068794035825
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "โอกาสตลาดทำนาย Lutnick ออกจาก Commerce ลดลงหลังฟังคำให้การในวุฒิสภา",
+      "translation": {
+        "sourceTitle": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-a54a419eb1e5cfee1d9b",
@@ -1808,7 +2138,13 @@
         "freshness": 0.914444537716953
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "Commerce ใส่ Megaspeed Indonesia และอีกหลายองค์กรในบัญชีดำหลังฟังคำให้การของ Lutnick ในวุฒิสภา",
+      "translation": {
+        "sourceTitle": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-6389f7bec13acef91909",
@@ -1836,7 +2172,13 @@
         "freshness": 0.8334645117413833
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เฟดคิดทบทวนวิธีส่งสัญญาณอัตราดอกเบี้ย อะไรจะมาแทน ‘dot plot’?",
+      "translation": {
+        "sourceTitle": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-ac9610821573dd923b1a",
@@ -1864,7 +2206,13 @@
         "freshness": 0.8835088503421118
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "Microsoft เร่งความพร้อมเข้ารหัสยุคหลังควอนตัมเป็นปี 2027 หลังคำเตือนจาก NSA",
+      "translation": {
+        "sourceTitle": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-7108c3241460b7e4ed73",
@@ -1892,7 +2240,13 @@
         "freshness": 0.8733925449685254
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "Amazon ลงนามข้อตกลงกับคู่แข่ง Zipline เพื่อเพิ่มการส่งสินค้าด้วยโดรน",
+      "translation": {
+        "sourceTitle": "Amazon signs deal with rival Zipline to boost drone deliveries",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-aa11cd67b12e6f1f01fc",
@@ -1920,7 +2274,13 @@
         "freshness": 0.9106475489522213
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ช็อกโกแลต เบียร์ และชิ้นส่วนรถยนต์ เคยค้ำจุน Rust Belt ส่วนนี้ ตอนนี้เป็นเดิมพันชิป AI มูลค่า 100 พันล้านดอลลาร์ของ Micron",
+      "translation": {
+        "sourceTitle": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-de8a3cb84b84a4d5b887",
@@ -1948,7 +2308,13 @@
         "freshness": 0.8023192798128996
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "สายการบินเดิมพันกลุ่มคนรวยมากขึ้นเพื่อเพิ่มกำไรในหลายปีข้างหน้า",
+      "translation": {
+        "sourceTitle": "Airlines bet on the rich like never before to fuel profits for years to come",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-b194411b1bc2c5b40b78",
@@ -1976,7 +2342,13 @@
         "freshness": 0.9111114227544362
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "Micron ให้ความมั่นใจช่วงสิ้นปีเกี่ยวกับการสร้าง AI แต่ยังมีความสงสัยอยู่",
+      "translation": {
+        "sourceTitle": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-805e1c5c287dd9dc67df",
@@ -2004,7 +2376,13 @@
         "freshness": 0.8449304517376728
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "นักวิจารณ์วิจารณ์ ‘Avengers: Doomsday’ ทดสอบจริงจะเกิดหลังสุดสัปดาห์เปิดตัว",
+      "translation": {
+        "sourceTitle": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-9fce00fceb00a9a1bfdf",
@@ -2032,7 +2410,13 @@
         "freshness": 0.9174234407737768
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "คดีฟ้องขอให้ยกเลิกการเปลี่ยนชื่อทะเลสาบ Ontario เป็น 'Lake America' โดยทรัมป์",
+      "translation": {
+        "sourceTitle": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-fa59bd944155ae7900a2",
@@ -2060,7 +2444,13 @@
         "freshness": 0.8820886073231166
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ประธาน Fed นิวยอร์ก วิลเลียมส์ กล่าวว่าเงินเฟ้อขับเคลื่อนโดย AI อาจต้องใช้อัตราดอกเบี้ยที่สูงขึ้น",
+      "translation": {
+        "sourceTitle": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-db293e7b2178e8098763",
@@ -2088,7 +2478,13 @@
         "freshness": 0.875127910475759
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ไอพีโอร้อนแรงอีกแห่งเข้าร่วม Nasdaq 100 อย่างรวดเร็ว พร้อม Micron ก้าวขึ้นในสายโซ่อาหาร AI",
+      "translation": {
+        "sourceTitle": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-64a0c756e5228ab850b3",
@@ -2116,7 +2512,13 @@
         "freshness": 0.9454452104353548
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "คู่มือการลงทุนของ Jim Cramer: บทเรียนสองข้อที่นักลงทุนควรรู้",
+      "translation": {
+        "sourceTitle": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:35.890Z"
+      }
     },
     {
       "id": "feed-ce06094062895c588ad3",
@@ -2144,7 +2546,13 @@
         "freshness": 0.8719229654155931
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "กูเกิลเปิดตัวโมเดล AI Gemini Helium ที่ช่วยลดต้นทุนการเขียนโค้ด",
+      "translation": {
+        "sourceTitle": "Google launches Gemini Helium AI model that can cut coding costs",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-b522a6c7d6739078cc05",
@@ -2172,7 +2580,13 @@
         "freshness": 0.7261365733030882
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เอลิซาเบธ โฮล์มส์ ขอปล่อยตัวจากคุกในความท้าทายใหม่ต่อคำพิพากษา Theranos",
+      "translation": {
+        "sourceTitle": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-e76eedbb97256248fff5",
@@ -2200,7 +2614,13 @@
         "freshness": 0.7770586983824728
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เอกสารเผย Nvidia ให้ผู้ให้บริการคลาวด์ AI ตรวจสอบลูกค้าของลูกค้า",
+      "translation": {
+        "sourceTitle": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-31179c31acad3f939449",
@@ -2228,7 +2648,13 @@
         "freshness": 0.8115982694999951
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "สำนักงานครอบครัวประทะกันในการพยายามเพิ่มจำนวนพนักงาน",
+      "translation": {
+        "sourceTitle": "Family offices butt heads as they try to boost headcount",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-55845a25cb9873d17104",
@@ -2256,7 +2682,13 @@
         "freshness": 0.7966378241986523
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "Anthropic เตรียมเข้าร่วม Nasdaq-100 หุ้นน่าจะได้รับความต้องการสูง",
+      "translation": {
+        "sourceTitle": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-ffd8fa32297d9d19ace2",
@@ -2284,7 +2716,13 @@
         "freshness": 0.7459117738500289
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ยอดขาย CD พุ่ง — สาเหตุ Gen Z ขับเคลื่อนการฟื้นฟูเพลงแบบกายภาพ",
+      "translation": {
+        "sourceTitle": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-c2432bc755bfe5318ee6",
@@ -2312,7 +2750,13 @@
         "freshness": 0.8859510721218056
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ราคาน้ำมันขึ้นมากกว่า 5% สัปดาห์นี้ หลังการโจมตีเรือบรรทุกน้ำมันของอิหร่านลามเกินช่องแคบฮอร์มุซ",
+      "translation": {
+        "sourceTitle": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-7fe41ad29b70494ba7f2",
@@ -2340,7 +2784,13 @@
         "freshness": 0.8300614122402377
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เรากำลังซื้ออีกครั้งในตลาดที่ยังขายเกินแม้หลังการดีดตัวอย่างน่าทึ่งเมื่อวันพฤหัสบดี",
+      "translation": {
+        "sourceTitle": "We're buying again in a market still oversold even after Thursday's incredible rally",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-2076b03b15dd81f94c83",
@@ -2368,7 +2818,13 @@
         "freshness": 0.8125193546278904
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "หุ้น Darden Restaurants ปรับขึ้นจากความร่วมมือกับ Uber Eats และการฟื้นตัวของ Olive Garden",
+      "translation": {
+        "sourceTitle": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-43a51b7fa23f8d550a2f",
@@ -2396,7 +2852,13 @@
         "freshness": 0.7888983039337194
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "คาดการณ์ราคาทองแดงปี 2027: ตลาดโลหะจะเลิกบูม AI อันแผ่วลงหรือไม่?",
+      "translation": {
+        "sourceTitle": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-c7bc739bbf555bea697e",
@@ -2424,7 +2886,13 @@
         "freshness": 0.80790098162617
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เบื้องหลังการฝึกฝนเข้มข้นที่นักกีฬา NFL ต้องผ่าน — เตรียมความพร้อมสู่เส้นทางอาชีพที่สองในวงการสื่อ",
+      "translation": {
+        "sourceTitle": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-6c297657368ecca26ff7",
@@ -2452,7 +2920,13 @@
         "freshness": 0.7678901426143648
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เอกชนสนใจ 401(k)s มานาน กฎใหม่กระทรวงแรงงานอาจช่วยให้เข้าถึงง่ายขึ้น",
+      "translation": {
+        "sourceTitle": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-9a00a9dda7f8386f7517",
@@ -2480,7 +2954,13 @@
         "freshness": 0.7464429070039489
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "วิศวกรสร้างเทคโนโลยีเสียงใหม่ปฏิวัติวงการที่อาจเปลี่ยนแปลงดนตรี",
+      "translation": {
+        "sourceTitle": "Engineers create revolutionary new sound technology that could transform music",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-650f343a00565d100c12",
@@ -2508,7 +2988,13 @@
         "freshness": 0.7664472620890934
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "นักวิทยาศาสตร์เปิดเผยต้นทุนแอบแฝงของการลดน้ำหนักเร็วเกินไป",
+      "translation": {
+        "sourceTitle": "Scientists reveal the hidden cost of losing weight too quickly",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-a693be942688524055c2",
@@ -2536,7 +3022,13 @@
         "freshness": 0.762121635955559
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "AI สามารถตรวจจับสัญญาณแรกของอัลไซเมอร์ในเวลาไม่ถึงหนึ่งนาที",
+      "translation": {
+        "sourceTitle": "AI could spot early signs of Alzheimer’s in under a minute",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-5f605c0264f8daed3b48",
@@ -2564,7 +3056,13 @@
         "freshness": 0.6394722374800881
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "กบออสเตรเลียตัวนี้มีพลังพิเศษเปลี่ยนสีที่ซ่อนเร้น",
+      "translation": {
+        "sourceTitle": "This australian frog has a hidden color-shifting superpower",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-b279562453baf2660cfe",
@@ -2592,7 +3090,13 @@
         "freshness": 0.6190019884268345
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "นักวิทยาศาสตร์ค้นพบภัยแอบแฝงต่อนาร์วาฮาลในอาร์กติก",
+      "translation": {
+        "sourceTitle": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-3e9906fe4f0b4bc36853",
@@ -2620,7 +3124,13 @@
         "freshness": 0.644077546805123
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "การกินไขมันสูงไม่กี่วันอาจทำให้เกิดการอักเสบได้เป็นสัปดาห์",
+      "translation": {
+        "sourceTitle": "A few days of high-fat eating could fuel inflammation for weeks",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-657e882212e830b6e2db",
@@ -2648,7 +3158,13 @@
         "freshness": 0.7588429413521809
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "สิ่งมีชีวิตที่แข็งแกร่งที่สุดบนโลกอาจอยู่รอดบนดาวอังคารได้มากกว่า 1,000 ปี",
+      "translation": {
+        "sourceTitle": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-45aaf8f7deb3c86486f6",
@@ -2676,7 +3192,13 @@
         "freshness": 0.7411099495585458
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "อุจจาระยุคโบราณอาจเปลี่ยนแปลงชีวิตบนโลกตลอดกาล",
+      "translation": {
+        "sourceTitle": "How prehistoric poop may have changed life on Earth forever",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:43.306Z"
+      }
     },
     {
       "id": "feed-746304958b930b5013aa",
@@ -2704,7 +3226,13 @@
         "freshness": 0.7295821047121163
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "เสียงของคุณอาจบ่งบอกว่า สมองและร่างกายของคุณกำลังแก่ตัวลงเร็วแค่ไหน",
+      "translation": {
+        "sourceTitle": "Your voice may reveal how fast your brain and body are aging",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:44.843Z"
+      }
     },
     {
       "id": "feed-857d678da4ebf5b86c75",
@@ -2732,7 +3260,13 @@
         "freshness": 0.5911311372008272
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "การใช้ยาปฏิชีวนะตั้งแต่เด็กสัมพันธ์กับความเสี่ยงที่สูงขึ้นของโรคลำไส้แปรปรวนในวัยหนุ่มสาว",
+      "translation": {
+        "sourceTitle": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:44.843Z"
+      }
     },
     {
       "id": "feed-3da21397ce1cd01fe04c",
@@ -2760,7 +3294,13 @@
         "freshness": 0.7504710511613908
       },
       "sentences": [],
-      "evidence": []
+      "evidence": [],
+      "titleTh": "ชาวโรมันโบราณอาจรักพืชปริศนานี้จนทำให้สูญพันธุ์",
+      "translation": {
+        "sourceTitle": "Ancient Romans may have loved this mysterious plant into extinction",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-20T01:43:44.843Z"
+      }
     }
   ]
 }
