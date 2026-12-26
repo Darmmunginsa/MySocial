@@ -1,0 +1,767 @@
+{
+  "demo": false,
+  "mode": "headlines",
+  "editionId": "headlines-1798253215064",
+  "generatedAt": "2026-12-26T02:46:54.153Z",
+  "sourceStatus": [
+    {
+      "source": "BBC News ไทย",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "source": "Thai PBS",
+      "status": "unavailable"
+    },
+    {
+      "source": "NASA",
+      "status": "unavailable"
+    },
+    {
+      "source": "BBC News World",
+      "status": "ok",
+      "count": 23
+    },
+    {
+      "source": "Thai PBS",
+      "status": "unavailable"
+    },
+    {
+      "source": "BBC Technology",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "source": "BBC Business",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "source": "Federal Reserve",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "CNBC Markets",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "source": "CNBC",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "ScienceDaily",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "source": "FXStreet",
+      "status": "unavailable"
+    }
+  ],
+  "items": [
+    {
+      "id": "feed-c739ab9cba64d085ebe9",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "\"ถ้าจะหยุดเลือดตอนนี้ ต้องโปะเงินปีละหมื่นล้าน\" งบ 'บัตรทอง' ไม่พอจริงหรือไม่ ถ้าต้องเพิ่มเงินควรมาจากไหน",
+      "summary": "พาดหัวจาก BBC News ไทย — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.com/thai/articles/c6x228xdr84go?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News ไทย",
+      "feedUrl": "https://feeds.bbci.co.uk/thai/rss.xml",
+      "language": "th",
+      "publishedAt": "2026-12-25T12:37:54.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News ไทย · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.7446860550140533
+      },
+      "sentences": [],
+      "evidence": []
+    },
+    {
+      "id": "feed-8c4859b8c6a478e5122f",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "\"พวกเขาต้องการสร้างบาดแผลทางจิตใจให้กับคนทั้งรุ่น\" เปิดคำบอกเล่าจากชาวอิหร่าน เมื่อสถานการณ์การทรมานและโทษประหารชีวิตทวีความรุนแรงขึ้น",
+      "summary": "พาดหัวจาก BBC News ไทย — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.com/thai/articles/cqgmmg9g47ldo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News ไทย",
+      "feedUrl": "https://feeds.bbci.co.uk/thai/rss.xml",
+      "language": "th",
+      "publishedAt": "2026-12-25T07:35:03.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News ไทย · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.6703543659040416
+      },
+      "sentences": [],
+      "evidence": []
+    },
+    {
+      "id": "feed-1bf444edeca0d4ba4414",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "\"โถปัสสาวะรวม\" เบื้องหลังปาร์ตี้คริสต์มาสแบ็คแพ็คเกอร์กับซากขยะเกลื่อนชายหาดซิดนีย์",
+      "summary": "พาดหัวจาก BBC News ไทย — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.com/thai/articles/crd99njpk22vo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News ไทย",
+      "feedUrl": "https://feeds.bbci.co.uk/thai/rss.xml",
+      "language": "th",
+      "publishedAt": "2026-12-25T06:22:37.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News ไทย · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.6537048918627291
+      },
+      "sentences": [],
+      "evidence": []
+    },
+    {
+      "id": "feed-1a50a51f4c0107d9313b",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-26T02:03:46.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.9851338711297802
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "รัสเซียยิงจรวดโจมตีเคียฟหลังสิ้นสุดสัญญาณหยุดยิงคริสต์มาส",
+      "translation": {
+        "sourceTitle": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-6e48c1f1e40fa63475ff",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "พาดหัวจาก BBC Business — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC Business",
+      "feedUrl": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "เศรษฐกิจ",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC Business · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.76657507161571
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "จีนเตือนวิกฤตเศรษฐกิจโลกจากกฎหมายชิปของสหรัฐ",
+      "translation": {
+        "sourceTitle": "China warns of global economic chaos over US chip law",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-1c664f2b5312d48287ef",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T21:15:05.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.8911745156288551
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "พายุในสหรัฐทำให้หลายพันคนไม่มีไฟฟ้าและเดินทางลำบากในวันคริสต์มาส",
+      "translation": {
+        "sourceTitle": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-133392b9d0b4e85bbfe2",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T16:09:00.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.8013207773580748
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "สมเด็จพระสันตะปาปาเลโออธิษฐานเผื่อเด็กในยูเครน กาซา และซูดานในพิธีอวยพรคริสต์มาส",
+      "translation": {
+        "sourceTitle": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-75e52bf72b46c7325e56",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T19:26:38.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.8582402081591349
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "ผู้มีอิทธิพลชาวแอฟริกาใต้ Sbahle Mpisane อายุ 33 ปี พบเสียชีวิตที่โจฮันเนสเบิร์ก",
+      "translation": {
+        "sourceTitle": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-4a003715848de2c56789",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T00:22:28.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.5768624965691266
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "ผู้นำบังกลาเทศที่ถูกโค่นล้มกล่าวว่าจะกลับมาได้ทุกเมื่อ ทำให้ผู้คนกลัวความรุนแรง",
+      "translation": {
+        "sourceTitle": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-08b3d7fc9fd06275795b",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-24T23:14:26.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.5633951491328263
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "น้ำท่วมในคองโกฯ คร่าชีวิตอย่างน้อย 115 คนที่กินชาซา",
+      "translation": {
+        "sourceTitle": "DR Congo floods kill at least 115 in Kinshasa",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-898bbb4544b9be5be75e",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T14:55:53.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.7812331294617048
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "เหตุใดความตึงเครียดระหว่างสหรัฐกับคิวบาจึงสูงขึ้นในขณะนี้?",
+      "translation": {
+        "sourceTitle": "Why are tensions high between the US and Cuba right now?",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-2413644003ad6924f90f",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "The Nairobi roundabout home to 50 churches",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T00:09:13.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.5742146241823323
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "วงเวียนไนโรบีที่มีโบสถ์มากถึง 50 แห่ง",
+      "translation": {
+        "sourceTitle": "The Nairobi roundabout home to 50 churches",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-3fcff874eb77be044cfd",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "summary": "พาดหัวจาก BBC News World — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC News World",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T00:02:53.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "สังคม",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC News World · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.5729532711020848
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "ทำไมมหาอำนาจของโลกที่ดูเหมือนมั่นคงจึงอาจเปราะบางกว่าที่คิด",
+      "translation": {
+        "sourceTitle": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-8848a0120791f8a25608",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "summary": "พาดหัวจาก BBC Technology — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC Technology",
+      "feedUrl": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-26T00:15:05.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "เทคโนโลยี",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC Technology · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.9486503338157235
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "นักพากย์เสียงเยอรมันกลัวว่าจะถูก AI แทนที่จนสูญพันธุ์",
+      "translation": {
+        "sourceTitle": "German voice actors who fear being dubbed out of existence by AI",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-6e2c8887450823faa213",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "summary": "พาดหัวจาก BBC Business — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc",
+      "sourceName": "BBC Business",
+      "feedUrl": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T07:52:16.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "เศรษฐกิจ",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BBC Business · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.6743737525056359
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "คริสต์มาสแสดงให้เห็นว่า 'ความกลัวของเราสามารถพบกับความหวังที่เกินคาด'",
+      "translation": {
+        "sourceTitle": "Christmas shows 'our fears can be met with hope beyond measure'",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-e20a35b45bf7aaf4769a",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "พาดหัวจาก BleepingComputer — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "feedUrl": "https://www.bleepingcomputer.com/feed/",
+      "language": "en",
+      "publishedAt": "2026-12-25T15:21:32.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "ความปลอดภัยไซเบอร์",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก BleepingComputer · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.7882220634199628
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "กูเกิลพบช่องโหว่ Anacron อายุหนึ่งปีที่ส่งผลกระทบต่อ Debian, Ubuntu, Kali Linux",
+      "translation": {
+        "sourceTitle": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-8ae9d19bb01e63eab42f",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "summary": "พาดหัวจาก CNBC Markets — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "sourceId": "cnbc",
+      "sourceName": "CNBC Markets",
+      "feedUrl": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "language": "en",
+      "publishedAt": "2026-12-25T12:00:01.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "ความปลอดภัยไซเบอร์",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก CNBC Markets · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.734954646387418
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "AI เร่งการโจมตีทางไซเบอร์ รูปแบบการทำงานดูคุ้นเคย",
+      "translation": {
+        "sourceTitle": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-82a663dd99aa7098de7a",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+      "summary": "พาดหัวจาก ScienceDaily — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+      "sourceId": "sciencedaily",
+      "sourceName": "ScienceDaily",
+      "feedUrl": "https://www.sciencedaily.com/rss/top.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T12:33:38.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "วิทยาศาสตร์",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก ScienceDaily · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.7435836332243972
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "นักวิทยาศาสตร์ค้นพบวิธีที่น่าประหลาดใจในการลดอาการหัวใจเต้นผิดจังหวะ",
+      "translation": {
+        "sourceTitle": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-4ec8539c8a4a6e3cb527",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "Ozempic may become less effective every time you stop and restart it",
+      "summary": "พาดหัวจาก ScienceDaily — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+      "sourceId": "sciencedaily",
+      "sourceName": "ScienceDaily",
+      "feedUrl": "https://www.sciencedaily.com/rss/top.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T08:56:25.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "วิทยาศาสตร์",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก ScienceDaily · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.6895635020681907
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "ยา Ozempic อาจลดประสิทธิภาพเมื่อหยุดใช้แล้วเริ่มใช้ใหม่",
+      "translation": {
+        "sourceTitle": "Ozempic may become less effective every time you stop and restart it",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-f3fbf924d9e28dbd9172",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "summary": "พาดหัวจาก ScienceDaily — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "sourceId": "sciencedaily",
+      "sourceName": "ScienceDaily",
+      "feedUrl": "https://www.sciencedaily.com/rss/top.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T15:33:18.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "วิทยาศาสตร์",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก ScienceDaily · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.7914490491088801
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "ปลาวาฬ 16,000 ตัวพบแหล่งอาหารที่ไม่คาดคิดในอาร์กติก",
+      "translation": {
+        "sourceTitle": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    },
+    {
+      "id": "feed-9cb17b74f66fd2da46e9",
+      "kind": "headline",
+      "status": "metadata",
+      "title": "A common dietary fat may be fueling chronic itching",
+      "summary": "พาดหัวจาก ScienceDaily — เปิดอ่านรายละเอียดและบริบทฉบับเต็มที่ต้นทาง",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+      "sourceId": "sciencedaily",
+      "sourceName": "ScienceDaily",
+      "feedUrl": "https://www.sciencedaily.com/rss/top.xml",
+      "language": "en",
+      "publishedAt": "2026-12-25T03:27:26.000Z",
+      "fetchedAt": "2026-12-26T02:46:54.153Z",
+      "category": "world",
+      "topic": "วิทยาศาสตร์",
+      "goldRelevance": null,
+      "region": null,
+      "reason": "รับพาดหัวจาก ScienceDaily · หมวดเบื้องต้นตามแหล่งและคำในพาดหัว · เรียงความสดโดยไม่ใช้ยอดคลิก",
+      "scores": {
+        "impact": 0.5,
+        "urgency": 0.5,
+        "publicValue": 0.5,
+        "geography": 0.5,
+        "freshness": 0.6151268259726091
+      },
+      "sentences": [],
+      "evidence": [],
+      "titleTh": "ไขมันในอาหารชนิดหนึ่งอาจเป็นสาเหตุทำให้คันเรื้อรัง",
+      "translation": {
+        "sourceTitle": "A common dietary fat may be fueling chronic itching",
+        "model": "gpt-4.1-mini",
+        "translatedAt": "2026-12-26T02:47:01.964Z"
+      }
+    }
+  ]
+}
